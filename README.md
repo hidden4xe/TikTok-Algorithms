@@ -7,6 +7,7 @@
 - X-Argus, X-Ladon, X-Gorgon, X-Khronos
 - Ladon Encrypt / Decrypt
 - TTEncrypt / Decrypt
+- Web Signature (5.3.3)
 - Device Register
 
 Telegram: <a href="https://t.me/hiddenexe">@hiddenexe</a>
